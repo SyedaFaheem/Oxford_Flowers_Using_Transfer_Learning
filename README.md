@@ -57,7 +57,7 @@ Efficient streaming with tf.data, batching, and prefetching
 
 Avoided NumPy loading to prevent RAM crashes
 
-##🧪 Case 1: Without Fine-Tuning (Feature Extraction)
+## 🧪 Case 1: Without Fine-Tuning (Feature Extraction)
 🔹 Method
 
 - Pretrained base models frozen
